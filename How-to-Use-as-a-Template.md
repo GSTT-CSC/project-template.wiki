@@ -23,7 +23,7 @@ gstt-i131-discharge-predictor
 Alternatively, clone and re-initialise locally:
 
 ```bash
-git clone https://github.com/YOUR_ORG/project-template.git my-new-project
+git clone https://github.com/GSTT_CSC/project-template.git my-new-project
 cd my-new-project
 rm -rf .git
 git init
